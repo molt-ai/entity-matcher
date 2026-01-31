@@ -1,0 +1,28 @@
+{
+  "name": "entity-matcher",
+  "version": "1.0.0",
+  "description": "Multi-layer entity matching engine. Determines if two strings refer to the same thing, even when wording, structure, or context differs. Free, local, no API.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node test/edge-cases.js"
+  },
+  "keywords": [
+    "entity-matching",
+    "fuzzy-matching",
+    "deduplication",
+    "record-linkage",
+    "nlp",
+    "semantic-similarity",
+    "embeddings",
+    "string-matching"
+  ],
+  "author": "molt-ai",
+  "license": "MIT",
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1"
+  }
+}
